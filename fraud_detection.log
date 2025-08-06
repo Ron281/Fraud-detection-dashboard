@@ -1,0 +1,172 @@
+2025-07-27 07:43:41,119 - ERROR - Error loading model: Model file not found at api\fraud_model_xgboost.pkl
+2025-07-27 07:44:11,869 - ERROR - Error loading model: Model file not found at ../api\fraud_model_xgboost.pkl
+2025-07-27 07:44:15,442 - ERROR - Error loading model: Model file not found at ../api\fraud_model_xgboost.pkl
+2025-07-27 07:44:53,120 - ERROR - Error loading model: Model file not found at .../api\fraud_model_xgboost.pkl
+2025-07-27 07:46:06,087 - INFO - Successfully loaded fraud detection model
+2025-07-27 07:46:06,120 - INFO - Successfully loaded dataset
+2025-07-27 07:46:06,475 - INFO - Dropped object columns: ['nameOrig', 'nameDest']
+2025-07-27 07:46:06,485 - INFO - Successfully performed feature engineering. Final shape: (100, 10)
+2025-07-27 07:48:32,278 - INFO - Successfully loaded fraud detection model
+2025-07-27 07:48:32,303 - INFO - Successfully loaded dataset
+2025-07-27 07:48:40,707 - INFO - Successfully loaded fraud detection model
+2025-07-27 07:48:40,730 - INFO - Successfully loaded dataset
+2025-07-27 07:48:45,072 - INFO - Successfully loaded fraud detection model
+2025-07-27 07:48:45,098 - INFO - Successfully loaded dataset
+2025-07-27 07:48:46,228 - INFO - Successfully loaded fraud detection model
+2025-07-27 07:48:46,256 - INFO - Successfully loaded dataset
+2025-07-27 07:48:47,056 - INFO - Successfully loaded fraud detection model
+2025-07-27 07:48:47,083 - INFO - Successfully loaded dataset
+2025-07-27 07:48:47,569 - INFO - Successfully loaded fraud detection model
+2025-07-27 07:48:47,598 - INFO - Successfully loaded dataset
+2025-07-27 07:48:49,787 - INFO - Successfully loaded fraud detection model
+2025-07-27 07:48:49,812 - INFO - Successfully loaded dataset
+2025-07-27 07:48:50,414 - INFO - Successfully loaded fraud detection model
+2025-07-27 07:48:50,442 - INFO - Successfully loaded dataset
+2025-07-27 07:48:50,635 - INFO - Successfully performed feature engineering. Final shape: (1, 10)
+2025-07-27 07:51:03,538 - INFO - Successfully loaded fraud detection model
+2025-07-27 07:51:03,566 - INFO - Successfully loaded dataset
+2025-07-27 07:51:08,030 - INFO - Successfully loaded fraud detection model
+2025-07-27 07:51:08,057 - INFO - Successfully loaded dataset
+2025-07-27 07:51:09,165 - INFO - Successfully loaded fraud detection model
+2025-07-27 07:51:09,194 - INFO - Successfully loaded dataset
+2025-07-27 07:51:10,028 - INFO - Successfully loaded fraud detection model
+2025-07-27 07:51:10,062 - INFO - Successfully loaded dataset
+2025-07-27 07:51:10,935 - INFO - Successfully loaded fraud detection model
+2025-07-27 07:51:10,961 - INFO - Successfully loaded dataset
+2025-07-27 07:51:11,585 - INFO - Successfully loaded fraud detection model
+2025-07-27 07:51:11,611 - INFO - Successfully loaded dataset
+2025-07-27 07:51:12,158 - INFO - Successfully loaded fraud detection model
+2025-07-27 07:51:12,185 - INFO - Successfully loaded dataset
+2025-07-27 07:51:12,351 - INFO - Successfully performed feature engineering. Final shape: (1, 12)
+2025-07-27 07:51:13,379 - INFO - Successfully loaded fraud detection model
+2025-07-27 07:51:13,404 - INFO - Successfully loaded dataset
+2025-07-27 07:51:13,564 - INFO - Successfully performed feature engineering. Final shape: (1, 12)
+2025-07-27 07:51:16,005 - INFO - Successfully loaded fraud detection model
+2025-07-27 07:51:16,035 - INFO - Successfully loaded dataset
+2025-07-27 07:51:16,237 - INFO - Successfully performed feature engineering. Final shape: (1, 12)
+2025-07-27 07:51:22,972 - INFO - Successfully loaded fraud detection model
+2025-07-27 07:51:23,000 - INFO - Successfully loaded dataset
+2025-07-27 07:51:23,192 - INFO - Successfully performed feature engineering. Final shape: (1, 12)
+2025-07-27 07:51:39,297 - INFO - Successfully loaded fraud detection model
+2025-07-27 07:51:39,324 - INFO - Successfully loaded dataset
+2025-07-27 07:51:41,162 - INFO - Successfully loaded fraud detection model
+2025-07-27 07:51:41,186 - INFO - Successfully loaded dataset
+2025-07-27 07:51:41,396 - INFO - Dropped object columns: ['nameOrig', 'nameDest']
+2025-07-27 07:51:41,414 - INFO - Successfully performed feature engineering. Final shape: (11142, 12)
+2025-07-27 08:06:16,377 - INFO - Successfully loaded fraud detection model
+2025-07-27 08:06:16,401 - INFO - Successfully loaded dataset
+2025-07-27 08:06:26,285 - INFO - Successfully loaded fraud detection model
+2025-07-27 08:06:26,311 - INFO - Successfully loaded dataset
+2025-07-27 08:06:27,058 - INFO - Successfully loaded fraud detection model
+2025-07-27 08:06:27,085 - INFO - Successfully loaded dataset
+2025-07-27 08:06:27,935 - INFO - Successfully loaded fraud detection model
+2025-07-27 08:06:27,959 - INFO - Successfully loaded dataset
+2025-07-27 08:06:28,356 - INFO - Successfully loaded fraud detection model
+2025-07-27 08:06:28,382 - INFO - Successfully loaded dataset
+2025-07-27 08:06:29,030 - INFO - Successfully loaded fraud detection model
+2025-07-27 08:06:29,058 - INFO - Successfully loaded dataset
+2025-07-27 08:06:29,779 - INFO - Successfully loaded fraud detection model
+2025-07-27 08:06:29,807 - INFO - Successfully loaded dataset
+2025-07-27 08:06:29,984 - INFO - Successfully performed feature engineering. Final shape: (1, 12)
+2025-07-27 08:06:42,590 - INFO - Successfully loaded fraud detection model
+2025-07-27 08:06:42,617 - INFO - Successfully loaded dataset
+2025-07-27 08:06:44,625 - INFO - Successfully loaded fraud detection model
+2025-07-27 08:06:44,654 - INFO - Successfully loaded dataset
+2025-07-27 08:06:44,843 - INFO - Dropped object columns: ['nameOrig', 'nameDest']
+2025-07-27 08:06:44,860 - INFO - Successfully performed feature engineering. Final shape: (11142, 12)
+2025-07-27 08:32:44,289 - INFO - Successfully loaded fraud detection model
+2025-07-27 08:32:44,324 - INFO - Successfully loaded dataset
+2025-07-27 09:12:41,248 - INFO - Successfully loaded fraud detection model
+2025-07-27 09:12:41,280 - INFO - Successfully loaded dataset
+2025-07-27 09:57:29,523 - INFO - Successfully loaded fraud detection model
+2025-07-27 09:57:29,575 - INFO - Successfully loaded dataset
+2025-07-27 09:57:55,693 - INFO - Successfully loaded fraud detection model
+2025-07-27 09:57:55,720 - INFO - Successfully loaded dataset
+2025-07-27 09:57:57,375 - INFO - Successfully loaded fraud detection model
+2025-07-27 09:57:57,407 - INFO - Successfully loaded dataset
+2025-07-27 09:57:57,798 - INFO - Successfully loaded fraud detection model
+2025-07-27 09:57:57,828 - INFO - Successfully loaded dataset
+2025-07-27 09:57:58,299 - INFO - Successfully loaded fraud detection model
+2025-07-27 09:57:58,330 - INFO - Successfully loaded dataset
+2025-07-27 09:57:58,943 - INFO - Successfully loaded fraud detection model
+2025-07-27 09:57:58,971 - INFO - Successfully loaded dataset
+2025-07-27 09:57:59,579 - INFO - Successfully loaded fraud detection model
+2025-07-27 09:57:59,606 - INFO - Successfully loaded dataset
+2025-07-27 09:57:59,775 - INFO - Successfully performed feature engineering. Final shape: (1, 12)
+2025-07-27 09:59:08,038 - INFO - Successfully loaded fraud detection model
+2025-07-27 09:59:08,063 - INFO - Successfully loaded dataset
+2025-07-27 09:59:08,089 - INFO - Dropped object columns: ['nameOrig', 'nameDest']
+2025-07-27 09:59:08,105 - INFO - Successfully performed feature engineering. Final shape: (11142, 12)
+2025-07-27 10:00:07,346 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:00:07,370 - INFO - Successfully loaded dataset
+2025-07-27 10:05:05,064 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:05:05,096 - INFO - Successfully loaded dataset
+2025-07-27 10:05:16,490 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:05:16,516 - INFO - Successfully loaded dataset
+2025-07-27 10:05:17,817 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:05:17,842 - INFO - Successfully loaded dataset
+2025-07-27 10:05:18,539 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:05:18,564 - INFO - Successfully loaded dataset
+2025-07-27 10:05:18,938 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:05:18,964 - INFO - Successfully loaded dataset
+2025-07-27 10:05:19,708 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:05:19,733 - INFO - Successfully loaded dataset
+2025-07-27 10:05:20,274 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:05:20,300 - INFO - Successfully loaded dataset
+2025-07-27 10:05:20,492 - INFO - Successfully performed feature engineering. Final shape: (1, 12)
+2025-07-27 10:05:44,364 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:05:44,391 - INFO - Successfully loaded dataset
+2025-07-27 10:13:47,191 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:13:47,215 - INFO - Successfully loaded dataset
+2025-07-27 10:13:53,515 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:13:53,542 - INFO - Successfully loaded dataset
+2025-07-27 10:13:54,517 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:13:54,544 - INFO - Successfully loaded dataset
+2025-07-27 10:13:55,649 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:13:55,677 - INFO - Successfully loaded dataset
+2025-07-27 10:13:56,073 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:13:56,104 - INFO - Successfully loaded dataset
+2025-07-27 10:13:57,081 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:13:57,117 - INFO - Successfully loaded dataset
+2025-07-27 10:13:57,751 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:13:57,780 - INFO - Successfully loaded dataset
+2025-07-27 10:13:57,967 - INFO - Successfully performed feature engineering. Final shape: (1, 12)
+2025-07-27 10:15:43,002 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:15:43,024 - INFO - Successfully loaded dataset
+2025-07-27 10:15:49,287 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:15:49,313 - INFO - Successfully loaded dataset
+2025-07-27 10:15:50,082 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:15:50,109 - INFO - Successfully loaded dataset
+2025-07-27 10:15:55,326 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:15:55,351 - INFO - Successfully loaded dataset
+2025-07-27 10:15:55,427 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:15:55,581 - INFO - Successfully loaded dataset
+2025-07-27 10:15:58,291 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:15:58,318 - INFO - Successfully loaded dataset
+2025-07-27 10:15:58,671 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:15:58,697 - INFO - Successfully loaded dataset
+2025-07-27 10:15:59,026 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:15:59,055 - INFO - Successfully loaded dataset
+2025-07-27 10:15:59,931 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:15:59,957 - INFO - Successfully loaded dataset
+2025-07-27 10:16:00,127 - INFO - Successfully performed feature engineering. Final shape: (1, 12)
+2025-07-27 10:16:00,421 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:16:00,450 - INFO - Successfully loaded dataset
+2025-07-27 10:16:00,661 - INFO - Successfully performed feature engineering. Final shape: (1, 12)
+2025-07-27 10:33:02,812 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:33:02,845 - INFO - Successfully loaded dataset
+2025-07-27 10:33:16,324 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:33:16,353 - INFO - Successfully loaded dataset
+2025-07-27 10:33:17,553 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:33:17,577 - INFO - Successfully loaded dataset
+2025-07-27 10:33:18,038 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:33:18,062 - INFO - Successfully loaded dataset
+2025-07-27 10:33:18,493 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:33:18,519 - INFO - Successfully loaded dataset
+2025-07-27 10:33:18,991 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:33:19,014 - INFO - Successfully loaded dataset
+2025-07-27 10:33:19,620 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:33:19,647 - INFO - Successfully loaded dataset
+2025-07-27 10:33:19,831 - INFO - Successfully performed feature engineering. Final shape: (1, 12)
+2025-07-27 10:34:07,636 - INFO - Successfully loaded fraud detection model
+2025-07-27 10:34:07,665 - INFO - Successfully loaded dataset

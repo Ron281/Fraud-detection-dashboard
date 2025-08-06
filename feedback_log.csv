@@ -1,0 +1,3 @@
+type,amount,oldbalanceOrg,newbalanceOrig,oldbalanceDest,newbalanceDest,nameOrig,nameDest,step,isFraud,Fraud_Prob,Threshold,Fraud_Flag,User_Feedback,Timestamp,WhatIfAmount
+TRANSFER,181.0,181.0,0.0,0.0,0.0,C123,C456,1,0,0.9996464,0.85,1,Legitimate,2025-07-27T15:28:43.951549,
+TRANSFER,181.0,181.0,0.0,0.0,0.0,C123,C456,1,0,0.9996464252471924,0.85,1,Fraud,2025-07-27T15:28:50.835397,
